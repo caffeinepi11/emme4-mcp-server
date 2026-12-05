@@ -2,6 +2,34 @@
 
 EMME Desktop을 Claude에서 조작하는 MCP 서버.
 
+## 설치
+
+1. Python 3.10 이상에서 패키지를 설치합니다.
+
+   ```
+   python -m pip install -r requirements.txt
+   ```
+
+2. Claude 데스크톱 앱 설정 파일 `%APPDATA%\Claude\claude_desktop_config.json`의 `"mcpServers"` 안에 아래 항목을 추가합니다.
+
+   ```json
+   "emme4": {
+     "command": "<python.exe 경로>",
+     "args": ["<emme4-mcp-server 폴더>\\server.py"]
+   }
+   ```
+
+   - `<python.exe 경로>`: 1번에서 패키지를 설치한 Python. 예: `C:\\Python311\\python.exe`
+   - `<emme4-mcp-server 폴더>`: 이 저장소를 받은 폴더
+   - JSON 안에서는 `\` 를 `\\` 로 두 번 씁니다.
+
+3. `config.example.json`을 복사해 `config.json`으로 저장합니다. 경로는 비워 둬도 됩니다.
+   EMME 설치 폴더는 자동으로 찾고, 프로젝트와 Data Bank 경로는 `emme_status`를 처음 부를 때 열려 있는 EMME Desktop 기준으로 채워집니다.
+
+4. Claude 데스크톱 앱을 완전히 종료했다가 다시 켭니다.
+
+5. EMME Desktop을 켜고 프로젝트를 연 뒤, Claude에게 `emme_status`를 실행해 달라고 해서 연결을 확인합니다.
+
 ## 도구 목록
 
 | 도구 | 설명 |

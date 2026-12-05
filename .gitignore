@@ -1,0 +1,7 @@
+logs/
+jobs/
+reports/
+_backup/
+config.json
+__pycache__/
+*.pyc

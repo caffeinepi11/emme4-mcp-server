@@ -1,0 +1,15 @@
+{
+  "project": "",
+  "database_dir": "",
+  "emme_install_dir": "",
+  "emme_python": "",
+  "emme_exe": "",
+  "backend": "attach",
+  "desktop_port": 0,
+  "file_encoding": "cp949",
+  "default_timeout_s": 3600,
+  "allow_modeller_tool": true,
+  "persistent_worker": true,
+  "worker_idle_timeout_s": 300,
+  "worker_start_timeout_s": 240
+}
